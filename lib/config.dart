@@ -1,1 +1,1 @@
-const String apiUrl = 'http://' '192.168.58.145' '/api';
+const String apiUrl = 'http://' '192.168.42.145' '/api';
